@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title description">
+  <title id="title">Church Bible study illustration</title>
+  <desc id="description">A welcoming church learning space with an open Bible, study notes, and children gathered around a table.</desc>
+  <defs>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#d8c6a9"/><stop offset="1" stop-color="#79634d"/></linearGradient>
+    <linearGradient id="table" x2="0" y2="1"><stop stop-color="#9b6742"/><stop offset="1" stop-color="#4f3026"/></linearGradient>
+    <linearGradient id="book" x2="0" y2="1"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#e9ddc4"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#room)"/>
+  <path d="M150 560V220h1300v340" fill="#533840" opacity=".28"/>
+  <rect x="230" y="150" width="1140" height="300" rx="12" fill="#33534d"/>
+  <path d="M285 205h330m-330 52h440m-440 52h270" stroke="#e7d7ac" stroke-width="8" opacity=".8"/>
+  <path d="M0 620h1600v380H0z" fill="#49352c"/>
+  <path d="M270 640h1060l-95 250H365z" fill="url(#table)"/>
+  <path d="M500 650q160-95 320 0 160-95 320 0v158q-160-76-320 0-160-76-320 0z" fill="url(#book)" stroke="#b48b55" stroke-width="10"/>
+  <path d="M820 650v158" stroke="#b48b55" stroke-width="8"/>
+  <g stroke="#9e8a68" stroke-width="7" stroke-linecap="round"><path d="M545 686h190m-190 24h205m-205 24h180M900 686h190m-190 24h205m-205 24h180"/></g>
+  <g>
+    <g transform="translate(200 0)"><path d="M0 630c-8-111 10-163 80-163s88 52 80 163z" fill="#fffaf0"/><circle cx="80" cy="405" r="48" fill="#805139"/><path d="M34 407q6-57 48-58 43 1 45 58-48-25-93 0z" fill="#241918"/></g>
+    <g transform="translate(530 0)"><path d="M0 630c-8-111 10-163 80-163s88 52 80 163z" fill="#f3eee1"/><circle cx="80" cy="405" r="48" fill="#9a6849"/><path d="M34 407q6-57 48-58 43 1 45 58-48-25-93 0z" fill="#241918"/></g>
+    <g transform="translate(900 0)"><path d="M0 630c-8-111 10-163 80-163s88 52 80 163z" fill="#fffaf0"/><circle cx="80" cy="405" r="48" fill="#70462f"/><path d="M34 407q6-57 48-58 43 1 45 58-48-25-93 0z" fill="#241918"/></g>
+    <g transform="translate(1230 0)"><path d="M0 630c-8-111 10-163 80-163s88 52 80 163z" fill="#f3eee1"/><circle cx="80" cy="405" r="48" fill="#a16b4b"/><path d="M34 407q6-57 48-58 43 1 45 58-48-25-93 0z" fill="#241918"/></g>
+  </g>
+  <rect x="36" y="928" width="426" height="40" rx="20" fill="#211218" opacity=".76"/>
+  <text x="249" y="954" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18">ILLUSTRATION · REPLACE WITH PARISH PHOTO</text>
+</svg>

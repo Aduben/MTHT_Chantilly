@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title description">
+  <title id="title">Children's church choir illustration</title>
+  <desc id="description">A warm illustration of children in white shawls singing together inside a church.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#65404a"/><stop offset="1" stop-color="#29161f"/></linearGradient>
+    <linearGradient id="light" x2="0" y2="1"><stop stop-color="#f8d994" stop-opacity=".85"/><stop offset="1" stop-color="#f8d994" stop-opacity="0"/></linearGradient>
+    <linearGradient id="robe" x2="0" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#d9d4c8"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#wall)"/>
+  <path d="M170 710V360a630 630 0 0 1 1260 0v350" fill="none" stroke="#c99f63" stroke-width="24" opacity=".55"/>
+  <path d="M430 710V375a370 370 0 0 1 740 0v335" fill="url(#light)" opacity=".6"/>
+  <path d="M0 735h1600v265H0z" fill="#231218"/>
+  <g fill="#f3d9a2" opacity=".8">
+    <path d="M285 300h125v180H285z"/><path d="M1190 300h125v180h-125z"/>
+  </g>
+  <g fill="#222" opacity=".5"><path d="M340 300v180M285 390h125M1252 300v180M1190 390h125" stroke="#523344" stroke-width="12"/></g>
+  <g>
+    <g transform="translate(255 0)">
+      <path d="M35 738c-5-157 16-231 94-231s99 74 94 231z" fill="url(#robe)"/>
+      <path d="M34 628q95 53 190 0l-20 42q-76 38-151 0z" fill="#e7d8b8"/>
+      <circle cx="129" cy="447" r="52" fill="#8a533c"/><path d="M78 444q7-67 57-63 48 4 52 62-29-24-58-20-26 4-51 21z" fill="#211915"/>
+      <path d="M105 452q23 14 47 0" fill="none" stroke="#472b26" stroke-width="6" stroke-linecap="round"/>
+      <path d="M114 433h5m29 0h5" stroke="#221715" stroke-width="7" stroke-linecap="round"/>
+      <path d="M103 479q26 20 52 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M129 534v98" stroke="#b48b43" stroke-width="8"/><path d="M113 557h32m-16-16v33" stroke="#b48b43" stroke-width="5"/>
+    </g>
+    <g transform="translate(505 18)">
+      <path d="M35 720c-5-146 16-215 94-215s99 69 94 215z" fill="url(#robe)"/>
+      <path d="M34 615q95 50 190 0l-20 40q-76 37-151 0z" fill="#b9d1c5"/>
+      <circle cx="129" cy="435" r="50" fill="#613b2b"/><path d="M80 433q8-58 52-59 46 0 49 62-44-31-101-3z" fill="#171414"/>
+      <path d="M105 426h6m35 0h6" stroke="#211515" stroke-width="7" stroke-linecap="round"/>
+      <path d="M110 468q19 17 38 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M129 525v100" stroke="#b48b43" stroke-width="8"/><path d="M113 549h32m-16-16v33" stroke="#b48b43" stroke-width="5"/>
+    </g>
+    <g transform="translate(755 0)">
+      <path d="M35 738c-5-157 16-231 94-231s99 74 94 231z" fill="url(#robe)"/>
+      <path d="M34 628q95 53 190 0l-20 42q-76 38-151 0z" fill="#e7d8b8"/>
+      <circle cx="129" cy="447" r="52" fill="#9b6244"/><path d="M78 444q7-67 57-63 48 4 52 62-29-24-58-20-26 4-51 21z" fill="#211915"/>
+      <path d="M103 433h6m39 0h6" stroke="#221715" stroke-width="7" stroke-linecap="round"/>
+      <path d="M103 479q26 20 52 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M129 534v98" stroke="#b48b43" stroke-width="8"/><path d="M113 557h32m-16-16v33" stroke="#b48b43" stroke-width="5"/>
+    </g>
+    <g transform="translate(1005 18)">
+      <path d="M35 720c-5-146 16-215 94-215s99 69 94 215z" fill="url(#robe)"/>
+      <path d="M34 615q95 50 190 0l-20 40q-76 37-151 0z" fill="#b9d1c5"/>
+      <circle cx="129" cy="435" r="50" fill="#70432f"/><path d="M80 433q8-58 52-59 46 0 49 62-44-31-101-3z" fill="#171414"/>
+      <path d="M105 426h6m35 0h6" stroke="#211515" stroke-width="7" stroke-linecap="round"/>
+      <path d="M110 468q19 17 38 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M129 525v100" stroke="#b48b43" stroke-width="8"/><path d="M113 549h32m-16-16v33" stroke="#b48b43" stroke-width="5"/>
+    </g>
+  </g>
+  <path d="M664 745h272l-26 140H690z" fill="#6a3b2e"/><path d="M695 770h210v86H695z" fill="#f6e8c9"/>
+  <path d="M720 790h78m-78 16h92m-92 16h84" stroke="#997548" stroke-width="5" stroke-linecap="round"/>
+  <rect x="36" y="928" width="426" height="40" rx="20" fill="#211218" opacity=".76"/>
+  <text x="249" y="954" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18">ILLUSTRATION · REPLACE WITH PARISH PHOTO</text>
+</svg>

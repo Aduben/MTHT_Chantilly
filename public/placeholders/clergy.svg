@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title description">
+  <title id="title">Ethiopian Orthodox clergy illustration</title>
+  <desc id="description">Illustration of clergy in white and gold vestments serving in a warmly lit church.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#412638"/><stop offset="1" stop-color="#170e17"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f5d38a" stop-opacity=".7"/><stop offset="1" stop-color="#f5d38a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cloth" x2="0" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#d9d0c0"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#wall)"/>
+  <ellipse cx="800" cy="440" rx="580" ry="500" fill="url(#glow)"/>
+  <path d="M130 800V390a670 670 0 0 1 1340 0v410" fill="none" stroke="#bb8e4f" stroke-width="22" opacity=".5"/>
+  <path d="M0 790h1600v210H0z" fill="#1e1218"/>
+  <g transform="translate(390 0)">
+    <path d="M90 790c0-218 40-319 190-319s190 101 190 319z" fill="url(#cloth)"/>
+    <path d="M280 480v300" stroke="#a98035" stroke-width="34"/><path d="M248 518h64m-32-36v72" stroke="#f4d58c" stroke-width="12"/>
+    <path d="M126 581q154 97 308 0" fill="none" stroke="#8b2940" stroke-width="32"/>
+    <circle cx="280" cy="379" r="94" fill="#87563c"/><path d="M191 368q6-117 94-116 92 1 95 120-41-34-91-30-46 4-98 26z" fill="#21191a"/>
+    <path d="M239 376h9m65 0h9" stroke="#201719" stroke-width="12" stroke-linecap="round"/>
+    <path d="M248 424q32 27 64 0" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M192 287q88-44 176 0l-14 40H206z" fill="#f0d892"/><path d="M204 292h150" stroke="#a57632" stroke-width="9"/>
+  </g>
+  <g transform="translate(870 72) scale(.82)">
+    <path d="M90 790c0-218 40-319 190-319s190 101 190 319z" fill="url(#cloth)"/>
+    <path d="M280 480v300" stroke="#a98035" stroke-width="34"/><path d="M248 518h64m-32-36v72" stroke="#f4d58c" stroke-width="12"/>
+    <path d="M126 581q154 97 308 0" fill="none" stroke="#27534b" stroke-width="32"/>
+    <circle cx="280" cy="379" r="94" fill="#6b422f"/><path d="M191 368q6-117 94-116 92 1 95 120-41-34-91-30-46 4-98 26z" fill="#21191a"/>
+    <path d="M239 376h9m65 0h9" stroke="#201719" stroke-width="12" stroke-linecap="round"/>
+    <path d="M248 424q32 27 64 0" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(790 260)" stroke="#d4ae62" stroke-width="12" fill="none" stroke-linecap="round">
+    <path d="M0 0v170m-58-112h116m-42-34h-32m16-30v128"/>
+    <path d="M-120 170q34 44 0 88m240-88q-34 44 0 88" stroke-width="7"/>
+  </g>
+  <rect x="36" y="928" width="426" height="40" rx="20" fill="#211218" opacity=".76"/>
+  <text x="249" y="954" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18">ILLUSTRATION · REPLACE WITH PARISH PHOTO</text>
+</svg>

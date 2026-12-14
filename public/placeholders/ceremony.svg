@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title description">
+  <title id="title">Ethiopian Orthodox feast-day procession illustration</title>
+  <desc id="description">Illustration of a colorful Ethiopian Orthodox outdoor procession with ceremonial umbrellas and a processional cross.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#526d80"/><stop offset="1" stop-color="#e6b879"/></linearGradient>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#937247"/><stop offset="1" stop-color="#453628"/></linearGradient>
+  </defs>
+  <rect width="1600" height="620" fill="url(#sky)"/>
+  <path d="M0 570q240-160 500 0 260-170 530 0 290-185 570 0v430H0z" fill="#53694e"/>
+  <path d="M0 690h1600v310H0z" fill="url(#ground)"/>
+  <circle cx="1270" cy="178" r="92" fill="#ffe1a0" opacity=".85"/>
+  <g transform="translate(765 205)" stroke="#d7af62" stroke-width="15" fill="none" stroke-linecap="round"><path d="M0 0v365m-105-258h210m-150-70h90m-45-48v240"/><circle cx="0" cy="0" r="24"/></g>
+  <g>
+    <path d="M190 400q150-185 300 0z" fill="#e6bc62"/><path d="M190 400q150-125 300 0" fill="#8c3441"/><path d="M265 340q75-48 150 0" fill="none" stroke="#fff4db" stroke-width="16"/>
+    <path d="M1090 380q160-198 320 0z" fill="#f0d58e"/><path d="M1090 380q160-135 320 0" fill="#8c3441"/><path d="M1160 315q90-62 180 0" fill="none" stroke="#fff4db" stroke-width="16"/>
+  </g>
+  <g fill="#f7f0e2">
+    <path d="M295 740c-12-125 4-190 70-190s82 65 70 190z"/><path d="M515 760c-12-142 4-215 75-215s87 73 75 215z"/>
+    <path d="M955 760c-12-142 4-215 75-215s87 73 75 215z"/><path d="M1215 740c-12-125 4-190 70-190s82 65 70 190z"/>
+  </g>
+  <g fill="#784c36">
+    <circle cx="365" cy="520" r="40"/><circle cx="590" cy="500" r="43"/><circle cx="1030" cy="500" r="43"/><circle cx="1285" cy="520" r="40"/>
+  </g>
+  <g fill="#201818"><path d="M326 518q5-47 41-47 38 1 41 47-42-17-82 0z"/><path d="M548 498q5-49 43-49 39 1 42 49-44-18-85 0z"/><path d="M988 498q5-49 43-49 39 1 42 49-44-18-85 0z"/><path d="M1246 518q5-47 41-47 38 1 41 47-42-17-82 0z"/></g>
+  <g fill="#d3aa5b"><path d="M350 600v90m-20-60h40m-20-20v40"/><path d="M575 590v105m-22-70h44m-22-22v44"/><path d="M1015 590v105m-22-70h44m-22-22v44"/><path d="M1265 600v90m-20-60h40m-20-20v40"/></g>
+  <rect x="36" y="928" width="426" height="40" rx="20" fill="#211218" opacity=".76"/>
+  <text x="249" y="954" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18">ILLUSTRATION · REPLACE WITH PARISH PHOTO</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title description">
+  <title id="title">Congregation illustration</title>
+  <desc id="description">Illustration of a diverse congregation gathered in white shawls for worship.</desc>
+  <defs>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#6b4c42"/><stop offset="1" stop-color="#21171a"/></linearGradient>
+    <linearGradient id="shawl" x2="0" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#d7d0c2"/></linearGradient>
+    <radialGradient id="window"><stop stop-color="#f4d38b" stop-opacity=".8"/><stop offset="1" stop-color="#f4d38b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#room)"/>
+  <ellipse cx="800" cy="320" rx="640" ry="390" fill="url(#window)"/>
+  <path d="M140 810V460a660 660 0 0 1 1320 0v350" fill="none" stroke="#cca15f" stroke-width="20" opacity=".6"/>
+  <g fill="#f4d38b" opacity=".68"><path d="M240 290h145v230H240z"/><path d="M1215 290h145v230h-145z"/></g>
+  <path d="M0 690h1600v310H0z" fill="#241519"/>
+  <g>
+    <g transform="translate(170 0)"><path d="M0 750c0-155 34-229 130-229s130 74 130 229z" fill="url(#shawl)"/><circle cx="130" cy="450" r="65" fill="#805038"/><path d="M67 454q4-76 65-77 61 2 64 77-69-30-129 0z" fill="#211818"/><path d="M98 456h8m48 0h8" stroke="#221817" stroke-width="8" stroke-linecap="round"/><path d="M104 492q26 17 52 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M12 615q118 64 236 0" fill="none" stroke="#d0a451" stroke-width="13"/></g>
+    <g transform="translate(475 24)"><path d="M0 730c0-146 34-216 130-216s130 70 130 216z" fill="url(#shawl)"/><circle cx="130" cy="440" r="62" fill="#9b6849"/><path d="M68 443q6-71 65-73 59 2 62 73-64-27-127 0z" fill="#291b18"/><path d="M99 446h8m48 0h8" stroke="#221817" stroke-width="8" stroke-linecap="round"/><path d="M104 481q26 18 52 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M12 603q118 64 236 0" fill="none" stroke="#b5c9b8" stroke-width="13"/></g>
+    <g transform="translate(780 0)"><path d="M0 750c0-155 34-229 130-229s130 74 130 229z" fill="url(#shawl)"/><circle cx="130" cy="450" r="65" fill="#71462f"/><path d="M67 454q4-76 65-77 61 2 64 77-69-30-129 0z" fill="#211818"/><path d="M98 456h8m48 0h8" stroke="#221817" stroke-width="8" stroke-linecap="round"/><path d="M104 492q26 17 52 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M12 615q118 64 236 0" fill="none" stroke="#d0a451" stroke-width="13"/></g>
+    <g transform="translate(1085 24)"><path d="M0 730c0-146 34-216 130-216s130 70 130 216z" fill="url(#shawl)"/><circle cx="130" cy="440" r="62" fill="#a76b4c"/><path d="M68 443q6-71 65-73 59 2 62 73-64-27-127 0z" fill="#291b18"/><path d="M99 446h8m48 0h8" stroke="#221817" stroke-width="8" stroke-linecap="round"/><path d="M104 481q26 18 52 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M12 603q118 64 236 0" fill="none" stroke="#b5c9b8" stroke-width="13"/></g>
+  </g>
+  <path d="M0 790h1600v42H0zm0 102h1600v42H0z" fill="#4a2d24"/>
+  <rect x="36" y="928" width="426" height="40" rx="20" fill="#211218" opacity=".76"/>
+  <text x="249" y="954" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18">ILLUSTRATION · REPLACE WITH PARISH PHOTO</text>
+</svg>

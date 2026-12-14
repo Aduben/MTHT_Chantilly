@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title description">
+  <title id="title">Ethiopian Orthodox sanctuary illustration</title>
+  <desc id="description">A richly colored church sanctuary with a domed ceiling, icon panels, candles, and a processional cross.</desc>
+  <defs>
+    <linearGradient id="interior" x2="0" y2="1"><stop stop-color="#6b3f36"/><stop offset=".58" stop-color="#382126"/><stop offset="1" stop-color="#1b1116"/></linearGradient>
+    <radialGradient id="dome"><stop stop-color="#f8d895"/><stop offset=".7" stop-color="#c18145"/><stop offset="1" stop-color="#673431"/></radialGradient>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f7e3a9"/><stop offset="1" stop-color="#a66d31"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#interior)"/>
+  <path d="M75 800V395a725 510 0 0 1 1450 0v405" fill="none" stroke="#d0a259" stroke-width="26" opacity=".8"/>
+  <path d="M170 800V390a630 445 0 0 1 1260 0v410" fill="url(#dome)" opacity=".75"/>
+  <g fill="none" stroke="#f4d18a" opacity=".7">
+    <path d="M800 35v320m-300-160h600m-500-100 400 220m0-220L600 295" stroke-width="5"/>
+    <circle cx="800" cy="205" r="115" stroke-width="8"/><circle cx="800" cy="205" r="80" stroke-width="4"/>
+  </g>
+  <g fill="#382025" stroke="#e1b46a" stroke-width="10">
+    <path d="M215 490h180v244H215z"/><path d="M430 490h180v244H430z"/>
+    <path d="M990 490h180v244H990z"/><path d="M1205 490h180v244h-180z"/>
+  </g>
+  <g fill="#d78a4c" opacity=".95">
+    <circle cx="305" cy="570" r="40"/><path d="M250 680q55-120 110 0z"/>
+    <circle cx="520" cy="570" r="40"/><path d="M465 680q55-120 110 0z"/>
+    <circle cx="1080" cy="570" r="40"/><path d="M1025 680q55-120 110 0z"/>
+    <circle cx="1295" cy="570" r="40"/><path d="M1240 680q55-120 110 0z"/>
+  </g>
+  <path d="M550 770h500V555H550z" fill="#6c372c" stroke="url(#gold)" stroke-width="15"/>
+  <path d="M650 770V615h300v155" fill="#29191b" stroke="#d7ad62" stroke-width="9"/>
+  <path d="M800 570v160m-57-108h114m-75-45h36m-18-28v145" stroke="#f0d48f" stroke-width="12" stroke-linecap="round"/>
+  <g fill="url(#gold)">
+    <path d="M130 825h45v-115h-45z"/><path d="M1420 825h45v-115h-45z"/>
+    <path d="M90 710h125l-22-65h-81z"/><path d="M1385 710h125l-22-65h-81z"/>
+  </g>
+  <path d="M0 845h1600v155H0z" fill="#171014"/>
+  <g stroke="#72503a" stroke-width="8"><path d="M0 890h1600M0 935h1600M0 980h1600"/></g>
+  <rect x="36" y="928" width="426" height="40" rx="20" fill="#211218" opacity=".76"/>
+  <text x="249" y="954" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18">ILLUSTRATION · REPLACE WITH PARISH PHOTO</text>
+</svg>
